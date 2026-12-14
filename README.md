@@ -29,6 +29,7 @@ Built using Python, pandas, scikit-learn, seaborn, matplotlib, and SQLite.
    - credit_risk/credit_risk_eda.py
    - credit_risk/credit_risk_model.py
 
+**Power BI Report** — Interactive loan portfolio dashboard with a credit score cutoff what-if slider (synthetic data). See `credit_risk/power_bi/`.
 ---
 
 ## **SQL Exploration**
