@@ -37,7 +37,7 @@ Raising the cutoff avoids more defaults but declines many more loans that would 
 - **Power Query:** `Credit Band` and `DTI Band` conditional columns; `loan_purpose` cleaned to readable labels.
 - **DAX measures:** Default Rate, Avg Interest Rate, Total Loans, Total Balance, Approved Loans, Approval Rate, Default Rate (Approved), Defaults Avoided, Good Loans Declined. The cutoff measures use `CALCULATE` with `FILTER(ALL(credit_score), ...)` so the slider overrides the credit-score filter context.
 - **What-if parameter:** Credit Score Cutoff (300-850, default 550).
-- Page checked against an independent pandas calculation. All card values matched.
+- Page checked against an independent excel calculation. All card values matched.
 
 ## Files
 
