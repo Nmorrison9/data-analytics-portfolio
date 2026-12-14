@@ -30,6 +30,7 @@ Raising the cutoff avoids more defaults but declines many more loans that would 
 - `loan_data.csv`: 5,000 loans, 13 columns (loan amount, term, interest rate, credit score, DTI, purpose, home ownership, default flag, and others).
 - 388 defaults (7.76%). Total balance $128.4M.
 - No dates or delinquency status, so the report cannot show trends over time or roll rates.
+- Credit bands here (300-449, 450-549, 550-649, 650-749, 750+) differ from the standard FICO tiers used in the Python EDA, so default rates by band differ between the two.
 
 ## How it was built
 
