@@ -50,3 +50,4 @@ Raising the cutoff avoids more defaults but declines many more loans that would 
 - Synthetic data: relationships (for example, flat pricing across bands) reflect how the data was generated.
 - No cost-of-default or margin inputs, so the cutoff comparison shows counts and rates, not profit.
 - Single snapshot, no time dimension.
+- Pricing is flat across bands because interest rates were generated randomly, independent of credit score.
